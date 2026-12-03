@@ -1,0 +1,6 @@
+ticker,market,quantity,side
+AAPL,US,1000,long
+AAPL,US,200,short
+00700.HK,HK,500,short
+600519.SH,CN,100,long
+000001.SZ,CN,2000,short
